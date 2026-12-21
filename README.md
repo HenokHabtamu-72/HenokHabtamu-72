@@ -7,7 +7,7 @@ I build instruments and visualizers for musicians. Outside the studio, I work on
 | [Planets](https://github.com/HenokHabtamu-72/Planets) | [TIDAL Visualizer](https://github.com/HenokHabtamu-72/Tidal-Visualizer) |
 | --- | --- |
 | [![Earth and the Moon in the Cosmos view of Planets](https://raw.githubusercontent.com/HenokHabtamu-72/Planets/main/docs/images/cosmos.png)](https://github.com/HenokHabtamu-72/Planets) | [![Four audio layers and two MIDI layers in TIDAL’s Synthwave view](https://raw.githubusercontent.com/HenokHabtamu-72/Tidal-Visualizer/main/docs/media/audio-and-midi.png)](https://github.com/HenokHabtamu-72/Tidal-Visualizer) |
-| What would an orbit sound like? In this VST3 synthesizer, four orbits shape a held note. Try **Saturn Rings Pad** and turn **Ring Speed** while holding a chord. | TIDAL turns a mix into a moving landscape. Layer audio and MIDI tracks, choose from 40 presets and export a video directly from your DAW. |
+| VST3 synthesizer, four orbits shape a held note. Try **Saturn Rings Pad** and turn **Ring Speed** while holding a chord. | TIDAL turns a mix into a moving landscape. Layer audio and MIDI tracks, choose from 40 presets and export a video directly from your DAW. |
 | [Watch the 13-second demo](https://raw.githubusercontent.com/HenokHabtamu-72/Planets/main/docs/Planets.mp4) · [Install on Windows](https://github.com/HenokHabtamu-72/Planets#install-in-fl-studio) | [See six presets in motion](https://github.com/HenokHabtamu-72/Tidal-Visualizer/blob/main/docs/media/hero.gif) · [Install on Windows or macOS](https://github.com/HenokHabtamu-72/Tidal-Visualizer#1-download-and-install) |
 
 ## Embedded systems and machine learning
